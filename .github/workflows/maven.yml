@@ -164,7 +164,7 @@ jobs:
         run: |
           import os
 
-          packages_apt_valid = ["libyaz5"]
+          packages_apt_valid = ["libyaz5", "yaz"]
           packages_apt = ""
           inputs_apt = os.environ["APT_PACKAGES"].replace(" ", "").split(",")
           for package in inputs_apt:
