@@ -2,6 +2,8 @@
 
 ## IN PROGRESS
 
+* FOLIO-4509 Allow yaz as an apt dependency in Maven workflows - in #182
+
 * (Add more progress summary items above here.)
 
 ## [1.17.6](https://github.com/folio-org/.github/tree/v1.17.6) (2026-10-28)
